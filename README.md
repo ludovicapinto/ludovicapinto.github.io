@@ -21,7 +21,7 @@
   </p>
 
   <p>
-    During my academic journey, I also had the opportunity to study at
+    During my academic journey, I also graduated in classical ballet at
     <strong>Teatro alla Scala</strong>, an experience that further strengthened
     my interest in culture, communication and the creative industries.
   </p>

@@ -60,3 +60,12 @@
     My personal project developed during the course, focused on redesigning and improving the MA COM web communication experience.
   </li>
 </ul>
+<h2>MA COM Campus</h2>
+
+<p>
+  A view of the University of Milan campus in Via Conservatorio, where I attend the MA COM programme.
+</p>
+
+<img src="portone-conservatorio.jpg"
+     alt="Entrance of the University of Milan campus in Via Conservatorio"
+     width="600">

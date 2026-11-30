@@ -40,3 +40,23 @@
   </p>
 
 </section>
+<h2>My Web Communication Projects</h2>
+
+<p>During the Web Communication course, I worked on the following repositories and projects:</p>
+
+<ul>
+  <li>
+    <a href="https://github.com/ale66/learn-web">Learn Web</a><br>
+    The main course repository, containing class materials, exercises and examples.
+  </li>
+
+  <li>
+    <a href="https://github.com/ale66/learn-web-playground-2026-27">Learn Web Playground 2026–27</a><br>
+    The shared class playground where students develop and test their web projects.
+  </li>
+
+  <li>
+    <a href="https://github.com/ale66/learn-web-playground-2026-27/tree/main/essays/ludovicapinto">My MA COM Refactoring Project</a><br>
+    My personal project developed during the course, focused on redesigning and improving the MA COM web communication experience.
+  </li>
+</ul>

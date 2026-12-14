@@ -1,5 +1,4 @@
 # ludovicapinto.github.io
-# ludovicapinto.github.io
 
 # Hi!! Welcome to my GitHub page
 
